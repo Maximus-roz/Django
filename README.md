@@ -1,10 +1,6 @@
-# Курсовая по базам данных 
+# Курсовая по Django
 ## О проекте (Description)
-В проекте реализована программа, которая собирает данные о самолетах в воздушных 
-пространствах тех стран, которые выберет пользователь.
-
-Чтобы получить географические координаты стран,используется API nominatim.openstreetmap.org, 
-информацию о самолетах — API opensky-network.org.
+В проекте реализовано создание интернет-магазина.
 
 ## 🚀 Быстрый старт (Installation & Run)
 
@@ -13,8 +9,7 @@
 
 ### Установка
 
-git clone https://github.com/Maximus-roz/PythonProject.git
+git clone https://github.com/Maximus-roz/Django
 cd src
 pip install -r requirements.txt
 
-в папке tests содержатся модули для тестирования проекта
