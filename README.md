@@ -13,3 +13,4 @@ git clone https://github.com/Maximus-roz/Django
 cd src
 pip install -r requirements.txt
 
+в папке tests содержатся модули для тестирования проекта
